@@ -1,3 +1,8 @@
+## How to use this plugin:                 
+
+Upload this plugin to your blog, Activate it.Then go to settings page of the plugin and set its options. 
+
+
 Following image shows the settings options of this plugin:          
            
 ![](https://github.com/mostafa272/Small-Heading-For-Post-Title/blob/master/screenshot-1.png)             
